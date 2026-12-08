@@ -6,10 +6,10 @@ Trabalho onde a regra de negócio encontra o sistema. Transformo rotinas fiscais
 
 ### Hoje
 
-- **Diretor de Operações e sócio** da Haerroc, importadora e e-commerce de hardware: fiscal, financeiro, precificação, operação e desenho de processos para o desenvolvimento de sistemas.
+- **Diretor de Operações** na Haerroc, importadora e e-commerce de hardware: fiscal, financeiro, precificação, operação e desenho de processos para o desenvolvimento de sistemas.
 - **Consultor fiscal e de marketplaces** na GRG Capital.
 - **Consultor PJ** na Delos Indústria de Alimentos: PCP, estrutura do sistema, precificação e regime tributário.
-- **Proprietário da Upflow**, onde desenvolvemos o [Contanota](https://contanota.com.br), sistema web de emissão de NF-e e NFS-e para MEI e Simples Nacional.
+- **Analista de sistemas e produto** na Upflow: regras fiscais e processos do [Contanota](https://contanota.com.br), sistema web de emissão de NF-e e NFS-e para MEI e Simples Nacional.
 
 ### Tecnologias
 
