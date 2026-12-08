@@ -1,16 +1,32 @@
-## Hi there 👋
+## Gabriel Dalarosa
 
-<!--
-**gbtx/gbtx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analista de Sistemas ERP · Fiscal, Tributário e PCP · Desenvolvimento e IA**
 
-Here are some ideas to get you started:
+Trabalho onde a regra de negócio encontra o sistema. Transformo rotinas fiscais, tributárias e de produção em processos e software que funcionam no dia a dia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Hoje
+
+- **Diretor de Operações** na Haerroc, importadora e e-commerce de hardware: fiscal, financeiro, precificação, operação e desenho de processos para o desenvolvimento de sistemas.
+- **Consultor fiscal e de marketplaces** na GRG Capital.
+- **Consultor PJ** na Delos Indústria de Alimentos: PCP, estrutura do sistema, precificação e regime tributário.
+- **Proprietário da Upflow**, onde desenvolvemos o [Contanota](https://contanota.com.br), sistema web de emissão de NF-e e NFS-e para MEI e Simples Nacional.
+
+### Tecnologias
+
+- **Linguagens:** Python, JavaScript e TypeScript (Node.js, Express, React) e C#
+- **Dados:** MySQL, PostgreSQL, MongoDB e BI
+- **Integrações:** APIs do Mercado Livre e do Bling, web scraping
+- **IA:** uso e implementação de agentes de IA
+- **ERP e e-commerce:** Tiny, Bling, GE Finance, Mercado Livre Full e Shopee
+
+### Domínio de negócio
+
+- **Fiscal e tributário:** ICMS, IPI, PIS/COFINS no Lucro Real, NF-e, CFOP e regimes especiais de importação (TTD/SC)
+- **PCP:** estrutura de produto (árvore de composição) e baixa de estoque
+- **Sistemas:** desenho de processos, migração de ERP e integração com sistemas contábeis
+
+A maior parte do meu código está em repositórios privados de produtos e de clientes.
+
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/gabrieldalarosa) · [gabriel@upflow.dev.br](mailto:gabriel@upflow.dev.br)
