@@ -29,4 +29,4 @@ A maior parte do meu código está em repositórios privados de produtos e de cl
 
 ### Contato
 
-[LinkedIn](https://www.linkedin.com/in/gabrieldalarosa) · [gabriel@upflow.dev.br](mailto:gabriel@upflow.dev.br)
+[Site](https://gabriel-dalarosa.github.io) · [LinkedIn](https://www.linkedin.com/in/gabrieldalarosa) · [GitLab](https://gitlab.com/gabriel-dalarosa) · [gabriel@upflow.dev.br](mailto:gabriel@upflow.dev.br)
